@@ -2,7 +2,7 @@
 # jobs:
 #   build:
 #     docker:
-#     - image: polishfiltersteam/sflb_image:3.0.12
+#     - image: polishfiltersteam/sflb_image:3.0.18
 #     working_directory: ~/git/KADhosts
 #     steps:
 #     - checkout
